@@ -1,47 +1,29 @@
-### Hi, I'm Aliaksei (Alexey) Choshau 👋
+# Aliaksei Choshau
 
-Applied AI Engineer and founder. I build defensible agentic systems, deterministic safety protocols, and Python backends — from concept and architecture to model evaluations, payment rails, and production deployment.
+**AI-Native Engineer · Coding-Agent Workflows · MCP · Evals**
 
-- 🤖 **Applied AI & Safety** — LLM agents with deterministic tool boundaries, MCP servers, empirical model evaluations (Evals), fail-closed guardrails
-- ⚙️ **Backend & Systems** — Python, FastAPI, Pydantic, async pipelines, SQLite, REST APIs, TypeScript, Docker, GCP, Render
-- ⛓ **Web3 & Automation** — TON and Ethereum smart contract guardrails, NFT mechanics, n8n pipelines, scheduled cloud daemons
-- ✈️ **Prior Systems Background** — Commercial aviation safety operations (SOPs), operational Kaizen, cross-border European execution
-- 🎨 **Studio & Work** — [369 Aether](https://369aether.net): websites and AI automation tools
+Minsk, Belarus · open to relocation to Montenegro (hybrid) and to remote work
+[hello@369aether.net](mailto:hello@369aether.net) · [LinkedIn](https://www.linkedin.com/in/aliaksei-choshau-43a61810b/)
 
----
+I ship and verify software built with coding agents. I work inside my own harness: an orchestrator skill with subagents, MCP tools, gated execution loops and a lesson log, and I measure what each change improves.
 
-### 🛠 Public Projects
+## Projects
 
-| Project | Direction | What | Key Metric / Verification | Stack |
-|---|---|---|---|---|
-| [mecenai](https://github.com/MonoVarTon/mecenai) · [▶ live demo](https://mecenai.onrender.com) | AI Safety & Evals | Production AI sales concierge: deterministic tool calling, MCP server in public registry, HMAC session integrity | **0/6 invented prices / stories** in comparative model benchmark; 5 security vulnerabilities patched | Python, FastAPI, MCP, Groq, Pytest, Render |
-| [moderated-live-operator](https://github.com/MonoVarTon/moderated-live-operator) | AI Safety | Human-in-the-loop control console: fail-closed state machine, mute-by-default audio, emergency kill-switch | **35/35 passing Vitest tests**, production build verified | React, TypeScript, Express, tRPC, Vitest |
-| [falcon-time-tracker](https://github.com/MonoVarTon/falcon-time-tracker) | Backend & QA | High-integrity dispatch time tracking engine with UTC persistence and DST transition handling | **112 automated pytest checks**, independent multi-model adversarial review (6 defects fixed) | FastAPI, SQLite, JavaScript, Pytest |
-| [jarvis-project-assistant](https://github.com/MonoVarTon/jarvis-project-assistant) | Agent Architecture | Privacy-first JARVIS-style autonomous project assistant skill: deep work protocols and verifiable telemetry | Systematic project planning & audit loops | Agent Specification, Markdown |
-| [vial-backend](https://github.com/MonoVarTon/vial-backend) | Web3 Systems | NFT state transformation and minting logic on TON blockchain | Non-custodial transaction lifecycle | Python, TON |
-| [Eggs-Of-Fortune](https://github.com/MonoVarTon/Eggs-Of-Fortune) | Web3 Prototype | Decentralized gaming smart contract and frontend prototype | **1st place**, Minsk Blockchain Hackathon 2019 | JavaScript, Ethereum |
+- **[Mecenai](https://github.com/MonoVarTon/mecenai)**: multi-tenant AI sales concierge and MCP server for artists and galleries. In production on [budzko.art](https://budzko.art); listed in the public MCP Registry. 59 pytest tests, CodeQL, an hourly deploy guard, and a model evaluation with a fix-and-rerun loop (see `docs/evals`).
+- **[Robinhood Chain Builder](https://github.com/MonoVarTon/robinhood-chain-builder)**: read-only, block-pinned evidence tool for public EVM contracts, with explicit confirmed / not_detected / unknown states and a written scope of what it does not claim. Beta with payment verification; 51 tests. Live at [scan.369aether.net](https://scan.369aether.net).
+- **[J.A.R.V.I.S. project assistant](https://github.com/MonoVarTon/jarvis-project-assistant)**: the public reference of my agent workflow: seven gates per task, a source-of-truth rule, mutation-checked tests, a lesson log.
+- **[Moderated Live Operator](https://github.com/MonoVarTon/moderated-live-operator)**: fail-closed human-in-the-loop console. Errors and timeouts block output; operator approval gates, kill-switch, audit telemetry; 43 Vitest tests.
+- **[Falcon Time Tracker](https://github.com/MonoVarTon/falcon-time-tracker)**: take-home assignment. DST-safe time tracking (23h and 25h days), migrations without data loss, 100+ pytest checks.
+- **[Eggs-Of-Fortune](https://github.com/MonoVarTon/Eggs-Of-Fortune)**: 1st place, Minsk Blockchain Hackathon 2019.
+- **[vial-backend](https://github.com/MonoVarTon/vial-backend)**: TON prototype. Contracts are compiled but not yet tested or audited, and the README says so.
 
----
+## How I work
 
-### 🔒 Operational Systems & Production Pipelines (Private / Client)
+- Every task goes through gates: start, tooling audit, reconnaissance, review of outbound text, action, persistence, close-out.
+- Claims about product state are checked against the repository, the code and the live service before anything else.
+- Tests are mandatory and proven by deliberate mutation; hard decisions are cross-checked between two agents.
+- No secrets in context, commit-author check before push, outbound messages only after approval.
 
-| Project | Domain | Operational Architecture |
-|---|---|---|
-| **AI Sticker Factory** | Multimodal AI · Web3 | Telegram Mini App: multimodal generation (Gemini Vision, Replicate, Bria), Stars & TON payments, GCP VM, Nginx, systemd |
-| **Content Factories** | Automation | Dockerized n8n pipelines: automated analysis → LLM synthesis → vertical video assembly via FFmpeg and Cloud Run jobs |
-| **TON Agent Wallet** | Research / Safety | Non-custodial agent financial guardrails: daily spending caps, address allowlists, replay-attack prevention |
-| **BK ArtStudio (budzko.art)** | Web Architecture | High-performance art platform (~40 pages), responsive galleries, international sales channels |
+## Contact
 
----
-
-### ⚙️ Core Technical Stack
-
-`Python` `FastAPI` `Pydantic` `LLM APIs` `Model Context Protocol (MCP)` `Pytest` `Vitest` `TypeScript` `React` `Docker` `Google Cloud (GCP)` `Render` `SQLite` `Telegram Bot API` `TON` `Ethereum` `GitHub Actions CI/CD`
-
----
-
-### 📬 Contact & Mobility
-
-- **Email:** [hello@369aether.net](mailto:hello@369aether.net)
-- **Telegram:** [@Geministop](https://t.me/Geministop) · **WhatsApp:** +375 25 642-74-92
-- **Location:** Belarus (Open to immediate international relocation & in-person engineering in San Francisco)
+Email: [hello@369aether.net](mailto:hello@369aether.net) · LinkedIn: [aliaksei-choshau](https://www.linkedin.com/in/aliaksei-choshau-43a61810b/)
