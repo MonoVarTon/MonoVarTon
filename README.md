@@ -9,7 +9,7 @@ I ship and verify software built with coding agents. I work inside my own harnes
 
 ## Projects
 
-- **[Mecenai](https://github.com/MonoVarTon/mecenai)**: multi-tenant AI sales concierge and MCP server for artists and galleries. In production on [budzko.art](https://budzko.art); listed in the public MCP Registry. 59 pytest tests, CodeQL, an hourly deploy guard, and a model evaluation with a fix-and-rerun loop (see `docs/evals`).
+- **[Mecenai](https://github.com/MonoVarTon/mecenai-showcase)** is an AI art concierge and MCP server for artists and galleries. [Try it on budzko.art](https://budzko.art/) · [Watch the demo](https://monovarton.github.io/mecenai-showcase/#film) · [Compare one-time packages](https://monovarton.github.io/mecenai-showcase/#plans).
 - **[Robinhood Chain Builder](https://github.com/MonoVarTon/robinhood-chain-builder)**: read-only, block-pinned evidence tool for public EVM contracts, with explicit confirmed / not_detected / unknown states and a written scope of what it does not claim. Beta with payment verification; 51 tests. Live at [scan.369aether.net](https://scan.369aether.net).
 - **[J.A.R.V.I.S. project assistant](https://github.com/MonoVarTon/jarvis-project-assistant)**: the public reference of my agent workflow: seven gates per task, a source-of-truth rule, mutation-checked tests, a lesson log.
 - **[Moderated Live Operator](https://github.com/MonoVarTon/moderated-live-operator)**: fail-closed human-in-the-loop console. Errors and timeouts block output; operator approval gates, kill-switch, audit telemetry; 43 Vitest tests.
